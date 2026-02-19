@@ -140,8 +140,7 @@ Download the project PPT:
 
 ## 📁 Files in This Repository
 
-* `DNN_LCA1.ipynb` – CNN implementation notebook
-* `Brain_Tumor_CNN_Presentation.pptx` – Project presentation
+* `brain_tumor_detection_using_cnn.ipynb` – CNN implementation notebook
 * `README.md` – Project documentation
 
 ---
